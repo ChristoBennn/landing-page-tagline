@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* TAGLINE */
+.tagline {
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+/* SECTION UMUM */
+.section {
+    max-width: 900px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+/* BACKGROUND ABU */
+.gray {
+    background-color: #f4f4f4;
+}
+
+/* GAMBAR */
+.image {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+/* CTA */
+.cta {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .tagline h1 {
+        font-size: 28px;
+    }
+
+    .section {
+        padding: 45px 15px;
+    }
+}
